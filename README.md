@@ -66,3 +66,7 @@ This project was built leveraging AI not as a shortcut, but as a compilation and
 During initial script iterations, the AI kept trying to output flat, hardcoded numerical values into the Excel sheets. I had to systematically re-engineer my prompts to enforce a strict **Formula-Based Architecture**. 
 
 Every calculation sheet now programmatically injects dynamic Excel syntax (like `=D2*F2`) instead of raw numbers. This means if I manually adjust a single price in the `Market_Data` tab, the entire analytics dashboard recalibrates instantly. I controlled the architecture; the AI just helped me execute it at a faster scale.
+
+## Demo workbook and disclosure
+
+The demo workbook My_Portfolio_DEMO.xlsx uses fictional tickers, companies, and prices, so no real account, trade, or position is shared. The script sanitize_portfolio_demo.py was created with AI assistance to build that demo version from the real workbook, and I reviewed it before using it. It only replaces real data with fictional data. The portfolio tracker itself, including the formulas, risk metrics, and the glass-box design, is my own work, built with AI as my engineering pair as described above.
